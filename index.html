@@ -1,0 +1,63 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="">
+
+  <meta property="og:title" content="">
+  <meta property="og:type" content="">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta property="og:image:alt" content="">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#fafafa">
+
+  <style>
+    .palette {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .color-cell {
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+
+<body>
+
+<p id="text">Hello world! This is HTML5 Boilerplate.</p>
+
+<div class="palette">
+  <div class="color-cell" data-color="red" style="background-color: red;"></div>
+  <div class="color-cell" data-color="green" style="background-color: green;"></div>
+  <div class="color-cell" data-color="blue" style="background-color: blue;"></div>
+  <div class="color-cell" data-color="orange" style="background-color: orange;"></div>
+  <div class="color-cell" data-color="purple" style="background-color: purple;"></div>
+</div>
+
+<script>
+  document.querySelectorAll('.color-cell').forEach(cell => {
+    cell.addEventListener('click', () => {
+      const selectedColor = cell.getAttribute('data-color');
+      document.getElementById('text').style.color = selectedColor;
+    });
+  });
+</script>
+
+</body>
+
+</html>
